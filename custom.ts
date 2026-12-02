@@ -118,8 +118,7 @@ namespace ezmaker {
      */
     //% help=github:pxt-ezmakershield-microbit/docs/reference/enable-bmp280-altitude-buttons
     //% blockId="EZMAKER_bmp280_altitude_buttons"
-    //% block="use barometric pressure sensor channel %channel relative altitude buttons | A: zero B: restore"
-    //% inlineInputMode=external
+    //% block="use barometric pressure sensor channel %channel relative altitude buttons A: zero B: restore"
     //% weight=99
     //% color="#7668D4"
     //% subcategory="I2C"
@@ -508,8 +507,7 @@ namespace ezmaker {
      */
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-ds18b20
     //% blockId="EZMAKER_ds18b20_read"
-    //% block="read DS18B20 temperature sensor (°C) | on %port"
-    //% inlineInputMode=external
+    //% block="read DS18B20 temperature sensor (°C) on %port"
     //% port.fieldEditor="gridpicker" port.fieldOptions.columns=3
     //% weight=80
     //% hiddenParts="temperature"
@@ -706,7 +704,6 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/set-neopixel-pixel-color
     //% blockId="EZMAKER_neopixel_set_pixel_color"
     //% block="set %npType neopixel on %pin pixel at %index to %color"
-    //% inlineInputMode=inline
     //% color.shadow="colorNumberPicker" color.defl=0x0000FF
     //% pin.fieldEditor="gridpicker"
     //% pin.fieldOptions.columns=3
@@ -865,7 +862,6 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/show-neopixel-rainbow
     //% blockId="EZMAKER_neopixel_show_rainbow"
     //% block="show rainbow on %npType neopixel on %pin from %startHue to %endHue"
-    //% inlineInputMode=inline
     //% startHue.min=1 startHue.max=360 startHue.defl=1
     //% endHue.min=1 endHue.max=360 endHue.defl=360
     //% pin.fieldEditor="gridpicker"
@@ -934,7 +930,6 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/show-neopixel-bar-graph
     //% blockId="EZMAKER_neopixel_show_bar_graph"
     //% block="show bar graph on %npType neopixel on %pin of %value up to %high"
-    //% inlineInputMode=inline
     //% high.defl=255
     //% pin.fieldEditor="gridpicker"
     //% pin.fieldOptions.columns=3

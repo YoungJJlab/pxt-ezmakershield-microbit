@@ -51,7 +51,7 @@
     "EZMakerBMP280DataType.Altitude|block": "상대고도 (m)",
     "EZMakerBMP280DataType.Temperature|block": "온도 (°C)",
     "ezmaker.readBMP280|block": "기압센서 %dataType 을 채널 %channel 에서 읽기||기준기압 %seaLevelPressure hPa",
-    "ezmaker.enableBMP280AltitudeButtons|block": "기압센서 채널 %channel 상대고도 버튼 사용 | A: 0m 설정 B: 기준 복원",
+    "ezmaker.enableBMP280AltitudeButtons|block": "기압센서 채널 %channel 상대고도 버튼 사용 A: 0m 설정 B: 기준 복원",
     "{id:subcategory}Analog": "아날로그",
     "{id:group}Light": "밝기",
     "{id:group}Sound": "소리",
