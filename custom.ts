@@ -74,6 +74,7 @@ enum EZMakerNeoPixelType {
 }
 
 //% weight=100 color="#FF5733" icon="\uf12e" block="ezmaker"
+//% groups=["Light","Sound","Voltage","Gas"]
 namespace ezmaker {
 
     let sensorDataSerialInitialized = false;
@@ -301,6 +302,7 @@ namespace ezmaker {
     //% weight=92
     //% color="#6A1B9A"
     //% subcategory="Analog"
+    //% group="Gas"
     export function readMQ2(gasType: EZMakerMQ2GasType, pin: EZMakerAnalogPin): number {
         let p: AnalogPin;
         switch(<number>pin) {
@@ -359,6 +361,7 @@ namespace ezmaker {
     //% weight=85
     //% color="#9A6700"
     //% subcategory="Analog"
+    //% group="Light"
     export function readLightRaw(pin: EZMakerAnalogPin): number {
         let p: AnalogPin;
         switch(<number>pin) {
@@ -381,6 +384,7 @@ namespace ezmaker {
     //% weight=84
     //% color="#9A6700"
     //% subcategory="Analog"
+    //% group="Light"
     export function readLightPercentage(pin: EZMakerAnalogPin): number {
         let raw = readLightRaw(pin);
         let percent = (raw * 100) / 1023.0;
@@ -398,6 +402,7 @@ namespace ezmaker {
     //% weight=82
     //% color="#1565C0"
     //% subcategory="Analog"
+    //% group="Sound"
     export function readSoundRaw(pin: EZMakerAnalogPin): number {
         let p: AnalogPin;
         switch(<number>pin) {
@@ -420,6 +425,7 @@ namespace ezmaker {
     //% weight=81
     //% color="#1565C0"
     //% subcategory="Analog"
+    //% group="Sound"
     export function readSoundPercentage(pin: EZMakerAnalogPin): number {
         let raw = readSoundRaw(pin);
         let percent = (raw * 100) / 1023.0;
@@ -437,6 +443,7 @@ namespace ezmaker {
     //% weight=60
     //% color="#2E7D32"
     //% subcategory="Analog"
+    //% group="Voltage"
     export function readVoltage(pin: EZMakerAnalogPin): number {
         let p: AnalogPin;
         switch(<number>pin) {
