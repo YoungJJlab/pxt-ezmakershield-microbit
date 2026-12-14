@@ -14,11 +14,24 @@ EZMAKER is the brand of **HAICT Inc.** The materials below are intended for scho
 2. Open **Extensions** and search for `https://github.com/YoungJJlab/pxt-ezmakershield-microbit`.
 3. Select the extension and open **ezmaker**. With Korean selected in the editor, the category is **이지메이커**.
 
-MakeCode gallery approval is pending. Use the repository URL to add the extension. Changes in this working folder become available through that URL after publication to GitHub. For immediate local testing, see [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md).
+Version 0.0.39 was officially registered as a MakeCode extension on 2026-12-14. For local testing, see [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md).
 
 ## Toolbox organization
 
-Sensors are organized by their connection: **Analog** (6 blocks), **Digital** (3 blocks) and **I2C** (2 blocks). **NeoPixel** (10 blocks) and **Data Transmission** (1 block) remain separate. DIY-A and DIY-B reads and DIY-B digital output (5 blocks) appear directly under **ezmaker**. Korean sensor labels are **아날로그**, **디지털** and **I2C**. Blocks for the same sensor share a color; their names still identify the sensor. Existing block IDs and TypeScript APIs remain unchanged. UART sensor support is not included; the shield's UART connector remains a hardware feature.
+Group names and dividers identify related blocks in each toolbox category. The **DIY-A** and **DIY-B** groups appear directly under **ezmaker**.
+
+| Toolbox location | Groups | Blocks |
+|---|---|---:|
+| Directly under **ezmaker** | DIY-A, DIY-B | 5 |
+| Analog | Light, Sound, Voltage, Gas | 6 |
+| Digital | MAX31850, DS18B20, DHT11 | 3 |
+| I2C | BMP280 | 2 |
+| NeoPixel | Basic, Bar·Ring, Effects | 10 |
+| Data Transmission | Send | 1 |
+
+Blocks in each toolbox group share a color setting. The NeoPixel groups **Basic** (`#299BC2`), **Bar·Ring** (`#AE6A2B`) and **Effects** (`#8953B6`) each use a different color.
+
+Existing block IDs and TypeScript APIs remain unchanged. The shield has a UART connector. This extension does not include UART sensor blocks or drivers.
 
 ## Implemented blocks and ports
 
@@ -109,13 +122,13 @@ Each lesson includes preparation, wiring, commented code, expected observations,
 
 ## Language, simulator and verification
 
-English is the base language. Korean localization covers blocks and main/subcategory labels; API names such as `ezmaker.readDS18B20` remain unchanged.
+English is the base language. Korean localization covers blocks, category and subcategory labels, and group names. API names such as `ezmaker.readDS18B20` are the same in both languages.
 
 Right-click an extension block and choose **Help** for its parameters, return values, connection notes and example. Korean editor settings select the Korean reference page and tooltips; English is the fallback. Browse all [English block references](docs/reference/README.md) or [한국어 블록 도움말](docs/reference/_locales/ko/README.md).
 
 The simulator does not model attached modules. MAX31850 and DS18B20 return example temperatures of 25.5 and 32.6 °C; DHT11 reports an absent-sensor error. Simulated light inputs or LEDs do not establish external-module behavior. Download to a V1 or V2 board to observe physical sensors and LEDs.
 
-[TESTING.md](TESTING.md) covers all 27 APIs, automated checks, expected results and hardware pass/fail procedures. [TESTING_ko.md](TESTING_ko.md) contains the Korean hardware checklist. Some physical module checks remain pending; confirmed and untested cases are distinguished. Publish the updated repository before supplying new lesson links in an approval reply.
+[TESTING.md](TESTING.md) covers all 27 APIs, automated checks, expected results and hardware pass/fail procedures. [TESTING_ko.md](TESTING_ko.md) contains the Korean hardware checklist. Some physical module checks remain pending; confirmed and untested cases are distinguished.
 
 ## License
 
