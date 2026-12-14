@@ -74,7 +74,7 @@ enum EZMakerNeoPixelType {
 }
 
 //% weight=100 color="#E47332" icon="\uf12e" block="ezmaker"
-//% groups=["Light","Sound","Voltage","Gas"]
+//% groups=["DIY-A","DIY-B","Light","Sound","Voltage","Gas","MAX31850","DS18B20","DHT11","BMP280","Basic","Bar·Ring","Effects","Send"]
 namespace ezmaker {
 
     let sensorDataSerialInitialized = false;
@@ -103,6 +103,7 @@ namespace ezmaker {
     //% weight=100
     //% color="#7668D4"
     //% subcategory="I2C"
+    //% group="BMP280"
     export function readBMP280(channel: EZMakerBMP280Channel, dataType: EZMakerBMP280DataType, seaLevelPressure: number = 1013.25): number {
         if (dataType === EZMakerBMP280DataType.Altitude
             && (channel === EZMakerBMP280Channel.Channel0 || channel === EZMakerBMP280Channel.Channel1)) {
@@ -122,6 +123,7 @@ namespace ezmaker {
     //% weight=99
     //% color="#7668D4"
     //% subcategory="I2C"
+    //% group="BMP280"
     export function enableBMP280AltitudeButtons(channel: EZMakerBMP280Channel): void {
         if (channel !== EZMakerBMP280Channel.Channel0 && channel !== EZMakerBMP280Channel.Channel1) return;
         bmp280AltitudeButtonChannel = channel;
@@ -161,6 +163,7 @@ namespace ezmaker {
     //% weight=100
     //% color="#6C8197"
     //% subcategory="Data Transmission"
+    //% group="Send"
     export function sendSensorData(values: number[]): void {
         if (!values) return;
         // Initialize only when this block is first used; leave later serial settings alone.
@@ -186,6 +189,7 @@ namespace ezmaker {
     //% pin.fieldOptions.columns=3
     //% weight=99
     //% color="#3FA76A"
+    //% group="DIY-B"
     export function writeDigitalPin(pin: EZMakerDigitalPin, value: number): void {
         switch (<number>pin) {
             case 108: pins.digitalWritePin(DigitalPin.P8, value); break;
@@ -209,6 +213,7 @@ namespace ezmaker {
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=100
     //% color="#5B93C9"
+    //% group="DIY-A"
     export function readDIYARaw(pin: EZMakerAnalogPin): number {
         let p: AnalogPin;
         switch(<number>pin) {
@@ -230,6 +235,7 @@ namespace ezmaker {
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=99
     //% color="#5B93C9"
+    //% group="DIY-A"
     export function readDIYAVoltage(pin: EZMakerAnalogPin): number {
         let p: AnalogPin;
         switch(<number>pin) {
@@ -253,6 +259,7 @@ namespace ezmaker {
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=95
     //% color="#3FA76A"
+    //% group="DIY-B"
     export function readDIYBAnalog(pin: EZMakerAnalogPin): number {
         let p: AnalogPin;
         switch(<number>pin) {
@@ -274,6 +281,7 @@ namespace ezmaker {
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=94
     //% color="#3FA76A"
+    //% group="DIY-B"
     export function readDIYBDigital(pin: EZMakerDigitalPin): boolean {
         let d: DigitalPin;
         switch (<number>pin) {
@@ -478,6 +486,7 @@ namespace ezmaker {
     //% hiddenParts="temperature"
     //% color="#E0604F"
     //% subcategory="Digital"
+    //% group="MAX31850"
     export function readMax31850(port: EZMakerDigitalPin): number {
         let p: DigitalPin;
         switch (<number>port) {
@@ -513,6 +522,7 @@ namespace ezmaker {
     //% hiddenParts="temperature"
     //% color="#3E9DA8"
     //% subcategory="Digital"
+    //% group="DS18B20"
     export function readDS18B20(port: EZMakerDigitalPin): number {
         // Reject invalid ports before inspecting or changing the last valid cache.
         let p: DigitalPin;
@@ -570,6 +580,7 @@ namespace ezmaker {
     //% weight=70
     //% color="#D65C96"
     //% subcategory="Digital"
+    //% group="DHT11"
     export function readDHT11(port: EZMakerDigitalPin, dataType: EZMakerDHT11DataType): number {
         let d: DigitalPin;
         switch (<number>port) {
@@ -689,6 +700,7 @@ namespace ezmaker {
     //% hiddenParts="neopixel"
     //% color="#299BC2"
     //% subcategory="NeoPixel"
+    //% group="Basic"
     export function setNeoPixelColorAll(npType: EZMakerNeoPixelType, pin: EZMakerDigitalPin, color: number): void {
         let strip = getNeoPixelStrip(pin, npType);
         strip.showColor(color);
@@ -711,6 +723,7 @@ namespace ezmaker {
     //% hiddenParts="neopixel"
     //% color="#299BC2"
     //% subcategory="NeoPixel"
+    //% group="Basic"
     export function setNeoPixelPixelColor(npType: EZMakerNeoPixelType, pin: EZMakerDigitalPin, index: number, color: number): void {
         let strip = getNeoPixelStrip(pin, npType);
         strip.setPixelColor(index, color);
@@ -733,6 +746,7 @@ namespace ezmaker {
     //% hiddenParts="neopixel"
     //% color="#299BC2"
     //% subcategory="NeoPixel"
+    //% group="Basic"
     export function setNeoPixelBrightness(npType: EZMakerNeoPixelType, pin: EZMakerDigitalPin, brightness: number): void {
         let strip = getNeoPixelStrip(pin, npType);
         strip.setBrightness(brightness);
@@ -753,6 +767,7 @@ namespace ezmaker {
     //% hiddenParts="neopixel"
     //% color="#299BC2"
     //% subcategory="NeoPixel"
+    //% group="Basic"
     export function clearNeoPixel(npType: EZMakerNeoPixelType, pin: EZMakerDigitalPin): void {
         let strip = getNeoPixelStrip(pin, npType);
         strip.clear();
@@ -784,8 +799,9 @@ namespace ezmaker {
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=86
     //% hiddenParts="neopixel"
-    //% color="#299BC2"
+    //% color="#AE6A2B"
     //% subcategory="NeoPixel"
+    //% group="Bar·Ring"
     export function setNeoPixelBar(pin: EZMakerDigitalPin, c1: number, c2: number, c3: number, c4: number, c5: number, c6: number, c7: number): void {
         let strip = getNeoPixelStrip(pin, EZMakerNeoPixelType.Bar);
         strip.setPixelColor(0, c1);
@@ -833,8 +849,9 @@ namespace ezmaker {
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=85
     //% hiddenParts="neopixel"
-    //% color="#299BC2"
+    //% color="#AE6A2B"
     //% subcategory="NeoPixel"
+    //% group="Bar·Ring"
     export function setNeoPixelRing(pin: EZMakerDigitalPin, c1: number, c2: number, c3: number, c4: number, c5: number, c6: number, c7: number, c8: number, c9: number, c10: number, c11: number, c12: number): void {
         let strip = getNeoPixelStrip(pin, EZMakerNeoPixelType.Ring);
         strip.setPixelColor(0, c1);
@@ -868,8 +885,9 @@ namespace ezmaker {
     //% pin.fieldOptions.columns=3
     //% weight=84
     //% hiddenParts="neopixel"
-    //% color="#299BC2"
+    //% color="#8953B6"
     //% subcategory="NeoPixel"
+    //% group="Effects"
     export function showNeoPixelRainbow(npType: EZMakerNeoPixelType, pin: EZMakerDigitalPin, startHue: number = 1, endHue: number = 360): void {
         let strip = getNeoPixelStrip(pin, npType);
         strip.showRainbow(startHue, endHue);
@@ -890,8 +908,9 @@ namespace ezmaker {
     //% pin.fieldOptions.columns=3
     //% weight=83
     //% hiddenParts="neopixel"
-    //% color="#299BC2"
+    //% color="#8953B6"
     //% subcategory="NeoPixel"
+    //% group="Effects"
     export function shiftNeoPixel(npType: EZMakerNeoPixelType, pin: EZMakerDigitalPin, offset: number = 1): void {
         let strip = getNeoPixelStrip(pin, npType);
         strip.shift(offset);
@@ -912,8 +931,9 @@ namespace ezmaker {
     //% pin.fieldOptions.columns=3
     //% weight=82
     //% hiddenParts="neopixel"
-    //% color="#299BC2"
+    //% color="#8953B6"
     //% subcategory="NeoPixel"
+    //% group="Effects"
     export function rotateNeoPixel(npType: EZMakerNeoPixelType, pin: EZMakerDigitalPin, offset: number = 1): void {
         let strip = getNeoPixelStrip(pin, npType);
         strip.rotate(offset);
@@ -935,8 +955,9 @@ namespace ezmaker {
     //% pin.fieldOptions.columns=3
     //% weight=81
     //% hiddenParts="neopixel"
-    //% color="#299BC2"
+    //% color="#AE6A2B"
     //% subcategory="NeoPixel"
+    //% group="Bar·Ring"
     export function showNeoPixelBarGraph(npType: EZMakerNeoPixelType, pin: EZMakerDigitalPin, value: number, high: number = 255): void {
         let strip = getNeoPixelStrip(pin, npType);
         strip.showBarGraph(value, high);

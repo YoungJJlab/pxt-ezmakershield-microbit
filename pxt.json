@@ -1,6 +1,6 @@
 {
     "name": "pxt-ezmakershield-microbit",
-    "version": "0.0.39",
+    "version": "0.0.40",
     "description": "EZmaker Shield for micro:bit",
     "license": "MIT",
     "public": true,

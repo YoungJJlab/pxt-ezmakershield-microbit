@@ -58,5 +58,15 @@
     "{id:group}Voltage": "전압",
     "{id:group}Gas": "가스",
     "{id:subcategory}Digital": "디지털",
+    "{id:group}DIY-A": "DIY-A",
+    "{id:group}DIY-B": "DIY-B",
+    "{id:group}MAX31850": "온도(MAX31850)",
+    "{id:group}DS18B20": "온도(DS18B20)",
+    "{id:group}DHT11": "온습도(DHT11)",
+    "{id:group}BMP280": "기압(BMP280)",
+    "{id:group}Basic": "기본",
+    "{id:group}Bar·Ring": "바·링",
+    "{id:group}Effects": "효과",
+    "{id:group}Send": "데이터 보내기",
     "{id:subcategory}I2C": "I2C"
 }
