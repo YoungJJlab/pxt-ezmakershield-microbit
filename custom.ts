@@ -210,6 +210,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-diy-a-raw
     //% blockId="EZMAKER_diya_read_raw"
     //% block="read DIY-A sensor raw value (0-1023) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=100
     //% color="#5B93C9"
@@ -232,6 +233,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-diy-a-voltage
     //% blockId="EZMAKER_diya_read_voltage"
     //% block="read DIY-A sensor voltage (0-3.3V) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=99
     //% color="#5B93C9"
@@ -256,6 +258,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-diy-b-analog
     //% blockId="EZMAKER_diyb_read_analog"
     //% block="read DIY-B sensor analog value (0-1023) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=95
     //% color="#3FA76A"
@@ -278,6 +281,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-diy-b-digital
     //% blockId="EZMAKER_diyb_read_digital"
     //% block="read DIY-B sensor digital input on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=94
     //% color="#3FA76A"
@@ -306,6 +310,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-mq2
     //% blockId="EZMAKER_mq2_read"
     //% block="read MQ2 gas sensor %gasType (ppm) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=92
     //% color="#B467C9"
@@ -365,6 +370,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-light-raw
     //% blockId="EZMAKER_light_read_raw"
     //% block="read light sensor raw value (0-1023) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=85
     //% color="#C18A25"
@@ -388,6 +394,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-light-percentage
     //% blockId="EZMAKER_light_read_percentage"
     //% block="read light sensor percentage (0-100) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=84
     //% color="#C18A25"
@@ -406,6 +413,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-sound-raw
     //% blockId="EZMAKER_sound_read_raw"
     //% block="read sound sensor raw value (0-1023) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=82
     //% color="#3D80D9"
@@ -429,6 +437,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-sound-percentage
     //% blockId="EZMAKER_sound_read_percentage"
     //% block="read sound sensor percentage (0-100) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=81
     //% color="#3D80D9"
@@ -447,6 +456,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-voltage
     //% blockId="EZMAKER_voltage_read"
     //% block="read voltage sensor (0-16.5V) on %pin"
+    //% inlineInputMode=inline
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=3
     //% weight=60
     //% color="#4FA73F"
@@ -481,6 +491,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-max31850
     //% blockId="EZMAKER_max31850_read"
     //% block="read high temp sensor temperature (°C) on %port"
+    //% inlineInputMode=inline
     //% port.fieldEditor="gridpicker" port.fieldOptions.columns=3
     //% weight=91
     //% hiddenParts="temperature"
@@ -517,6 +528,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-ds18b20
     //% blockId="EZMAKER_ds18b20_read"
     //% block="read DS18B20 temperature sensor (°C) on %port"
+    //% inlineInputMode=inline
     //% port.fieldEditor="gridpicker" port.fieldOptions.columns=3
     //% weight=80
     //% hiddenParts="temperature"
@@ -576,6 +588,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/read-dht11
     //% blockId="EZMAKER_dht11_read"
     //% block="read DHT11 %dataType on %port"
+    //% inlineInputMode=inline
     //% port.fieldEditor="gridpicker" port.fieldOptions.columns=3
     //% weight=70
     //% color="#D65C96"
@@ -716,6 +729,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/set-neopixel-pixel-color
     //% blockId="EZMAKER_neopixel_set_pixel_color"
     //% block="set %npType neopixel on %pin pixel at %index to %color"
+    //% inlineInputMode=inline
     //% color.shadow="colorNumberPicker" color.defl=0x0000FF
     //% pin.fieldEditor="gridpicker"
     //% pin.fieldOptions.columns=3
@@ -879,6 +893,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/show-neopixel-rainbow
     //% blockId="EZMAKER_neopixel_show_rainbow"
     //% block="show rainbow on %npType neopixel on %pin from %startHue to %endHue"
+    //% inlineInputMode=inline
     //% startHue.min=1 startHue.max=360 startHue.defl=1
     //% endHue.min=1 endHue.max=360 endHue.defl=360
     //% pin.fieldEditor="gridpicker"
@@ -950,6 +965,7 @@ namespace ezmaker {
     //% help=github:pxt-ezmakershield-microbit/docs/reference/show-neopixel-bar-graph
     //% blockId="EZMAKER_neopixel_show_bar_graph"
     //% block="show bar graph on %npType neopixel on %pin of %value up to %high"
+    //% inlineInputMode=inline
     //% high.defl=255
     //% pin.fieldEditor="gridpicker"
     //% pin.fieldOptions.columns=3
